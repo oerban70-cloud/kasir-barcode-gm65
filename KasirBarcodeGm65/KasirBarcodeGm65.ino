@@ -2,6 +2,7 @@
  * Kasir Barcode Warung — ESP32 + Scanner GM65 + LCD I2C
  *
  * Video YouTube (Short): https://youtube.com/shorts/upkkkt2aNpw
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=9484Wrt_f1E
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  *
  * Cara kerja:
