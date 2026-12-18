@@ -5,6 +5,7 @@ barang sendiri: nama dan harga muncul di LCD, buzzer berbunyi, dan
 total belanja bertambah tanpa kalkulator.
 
 Video YouTube (Short): https://youtube.com/shorts/upkkkt2aNpw
+Video tutorial lengkap: https://www.youtube.com/watch?v=9484Wrt_f1E
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
