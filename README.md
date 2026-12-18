@@ -4,7 +4,7 @@ Harga warung sering salah hitung? Kasir kecil ini memindai barcode
 barang sendiri: nama dan harga muncul di LCD, buzzer berbunyi, dan
 total belanja bertambah tanpa kalkulator.
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/upkkkt2aNpw
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
